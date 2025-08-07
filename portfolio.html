@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="syle.css">
+    <script src="portfolio.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#home" class="logo">Portfolio.</a>
+        <ul>
+            <li class="active"><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#qualification">Qualification</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="home">
+        <div class="home-info">
+            <h1>Hi, I'm <span>Tushar Kumar</span></h1>
+            <h2>I'm a <span id="dynamic-title"></span> from India (Bihar)</h2>
+            <p>Hey there, I'm <span>Tushar Kumar</span>, a curious mind who loves crafting clean code, smart designs,
+                and meaningful digital experiences. I don’t just build websites or apps — I bring ideas to life with
+                purpose, precision, and passion. Whether you’re here to explore, collaborate, or just say hi, you’re
+                absolutely welcome. Let’s create something amazing together.</p>
+            <div class="btn-sci">
+                <a href="#" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bx-envelope'></i></a>
+                    <a href="#"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="IMG_9683.PNG" alt=>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div>
+            <h2 class="about_me">About Me</h2>
+            <p class="about-p">Hi, I'm Tushar Kumar, a passionate web developer who loves building fast, responsive, and
+                user-friendly websites. Using technologies like HTML, CSS, and JavaScript, I turn ideas into fully
+                functional digital experiences.</p><br>
+            <p>I enjoy solving real-world problems with code and continuously learning new tools and frameworks to stay
+                ahead. Whether it's a personal blog, a business website, or a web app — I aim to deliver clean code,
+                thoughtful design, and great user experience.</p>
+            <p>When I'm not coding, you'll find me exploring design trends, listening to music, or reading about tech
+                innovations.</p>
+        </div>
+    </section>
+
+    <section id="qualification" class="qualification">
+        <h2>Qualification</h2>
+        <div class="qualification-list">
+            <div class="qualification-item">
+                <h3>Bachelor's Degree in Computer Science</h3>
+                <p>University Name, Year</p>
+            </div>
+            <div class="qualification-item">
+                <h3>Certification in Front-End Development</h3>
+                <p>Platform Name, Year</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div class="skill-item">
+                <span>HTML</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>CSS</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>JavaScript</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <span>React</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 75%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="projects-list">
+            <div class="project-item">
+                <img src="project1.jpg" alt="Project 1">
+                <h3>Calculator </h3>
+                <p>Description of project 1.</p>
+                <a href="#">Live Demo</a>
+                <a href="#">Code</a>
+            </div>
+            <div class="project-item">
+                <img src="project2.jpg" alt="Project 2">
+                <h3>Restraunt management system </h3>
+                <p>Description of project 2.</p>
+                <a href="#">Live Demo</a>
+                <a href="#">Code</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form action="https://formspree.io/f/your@email.com" method="POST">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</body>
+
+
+</html>
